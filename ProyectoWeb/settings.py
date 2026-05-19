@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-c9785)29-r-o6f%1qwexiq5#8i%d!@l(jnb_ir06$_o260z*i=
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['Plejachi.pythonanywhere.com']
 
 
 # Application definition
@@ -130,7 +130,7 @@ USE_TZ = True
 
 #------------Para que pueda ver imagenes-------------------
 
-
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 STATIC_URL = 'static/'
 
 #Le decimos cual sera la url publica que saldra en la barra del navegador
